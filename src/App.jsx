@@ -1,8 +1,11 @@
+import Navbar from "./components/common/Navbar";
+
 function App() {
   return (
-    <div className="min-h-screen bg-gray-100">
-      {/* App content will go here */}
-    </div>
+    <>
+      <Navbar />
+      <div className="p-6">{/* Page content will go here */}</div>
+    </>
   );
 }
 
